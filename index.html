@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Classic Snake Game - A beautifully designed browser-based snake game built with JavaScript">
+    <title>🐍 Snake Game</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container" id="game-container">
+        <header class="game-header">
+            <h1 class="game-title">🐍 SNAKE</h1>
+            <div class="score-board">
+                <div class="score-item" id="score-display">
+                    <span class="score-label">SKOR</span>
+                    <span class="score-value" id="score">0</span>
+                </div>
+                <div class="score-divider"></div>
+                <div class="score-item" id="highscore-display">
+                    <span class="score-label">TERTINGGI</span>
+                    <span class="score-value" id="highscore">0</span>
+                </div>
+            </div>
+        </header>
+
+        <div class="canvas-wrapper" id="canvas-wrapper">
+            <canvas id="gameCanvas"></canvas>
+            <div class="overlay" id="overlay">
+                <div class="overlay-content">
+                    <div class="overlay-icon" id="overlay-icon">🐍</div>
+                    <h2 class="overlay-title" id="overlay-title">Snake Game</h2>
+                    <p class="overlay-text" id="overlay-text">Tekan SPACE atau tap untuk mulai</p>
+                    <button class="btn-play" id="btn-play">MULAI</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="controls-mobile" id="controls-mobile">
+            <button class="ctrl-btn" id="ctrl-up" aria-label="Atas">▲</button>
+            <div class="ctrl-row">
+                <button class="ctrl-btn" id="ctrl-left" aria-label="Kiri">◄</button>
+                <button class="ctrl-btn" id="ctrl-down" aria-label="Bawah">▼</button>
+                <button class="ctrl-btn" id="ctrl-right" aria-label="Kanan">►</button>
+            </div>
+        </div>
+
+        <footer class="game-footer">
+            <span class="footer-hint">⌨️ Gunakan WASD / Arrow Keys &nbsp;|&nbsp; P = Pause</span>
+        </footer>
+    </div>
+
+    <div class="particles" id="particles"></div>
+
+    <script src="game.js"></script>
+</body>
+</html>
